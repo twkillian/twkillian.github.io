@@ -1,5 +1,14 @@
 - year: 2026
   papers:
+    - title: "Inference-Time Weak-to-Strong Transfer for Efficient Distillation"
+      authors: "Yuxiao Yang, Shangzhe Li, Tianrun Yu, Kaixiang Zhao, <strong>Taylor W. Killian</strong>, Weitong Zhang"
+      venue: "arXiv pre-print"
+      description: "We propose evaluating weak-teacher supervision at inference time using a closed-form policy derived from a KL-regularized distillation objective, avoiding repeated student training runs. Using verified responses from this inference-time policy, Inference-Time-Guided Rejection Fine-Tuning (IT-RFT) matches or exceeds standard on-policy distillation baselines across math, coding, and instruction-following benchmarks while reducing GPU-hours by up to 7.3x."
+      links:
+        - text: "Paper"
+          url: "https://arxiv.org/abs/2611.35245"
+      featured: false
+
     - title: "Recovering Reliable Supervision via Critique-Guided On-Policy Distillation"
       authors: "Kaixiang Zhao, Tianrun Yu, Shangzhe Li, Yuxiao Yang, Amanda Hughes, Weitong Zhang, <strong>Taylor W. Killian</strong>"
       venue: "arXiv pre-print"
