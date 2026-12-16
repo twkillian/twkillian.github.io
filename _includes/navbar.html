@@ -1,0 +1,17 @@
+{% assign is_home = false %}
+{% if page.url == '/' or page.url == '/index.html' %}
+  {% assign is_home = true %}
+{% endif %}
+<nav class="navbar">
+  <div class="container">
+    <a href="/" class="navbar-brand">Taylor W. Killian</a>
+    <ul class="navbar-nav">
+      <li><a href="{% if is_home %}#about{% else %}/#about{% endif %}">About</a></li>
+      <li><a href="{% if is_home %}#research{% else %}/research/{% endif %}"{% if page.url contains '/research' %} class="is-current"{% endif %}>Research</a></li>
+      <li><a href="{% if is_home %}#publications{% else %}/publications/{% endif %}"{% if page.url contains '/publications' %} class="is-current"{% endif %}>Papers</a></li>
+      <li><a href="{% if is_home %}#teaching{% else %}/teaching/{% endif %}"{% if page.url contains '/teaching' %} class="is-current"{% endif %}>Teaching</a></li>
+      <li><a href="{% if is_home %}#blog{% else %}/blog/{% endif %}"{% if page.url contains '/blog' or page.layout == 'post' %} class="is-current"{% endif %}>Blog</a></li>
+      <li><a href="https://adept-lab.cs.byu.edu/" class="navbar-nav-lab" target="_blank" rel="noopener"><img src="/assets/img/adept-mark-white.png" width="22" height="19" alt="" aria-hidden="true">ADEPT Lab</a></li>
+    </ul>
+  </div>
+</nav>

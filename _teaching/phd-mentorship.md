@@ -1,96 +1,71 @@
 ---
-# Layout: Use "teaching" for teaching posts
 layout: teaching
-
-# Title: The title of your teaching activity
 title: "Graduate Student Mentorship"
 card_title: "Graduate Student<br>Mentorship"
-
-# Order: Explicit display order on listings (lower shows first)
 order: 2
-
-# Date: Used for sorting (YYYY-MM-DD format)
 date: 2026-08-02
-
-# Status: Display text like "Ongoing", "Planned", "2020-2023", etc.
 status: "Recruiting"
-
-# Summary: Shown on listing cards
-summary: "Building a research group at BYU around sequential decision making under partial observability, delayed feedback, and irreversibility. Recruiting graduate students whose curiosity, not a fixed agenda, sets the direction."
-
-# Tags: List of tags to categorize the teaching activity
+summary: "Building the ADEPT Lab at BYU around sequential decision making under partial observability, delayed feedback, and irreversibility. Recruiting graduate students interested in developing their own research questions."
 tags: [Mentorship, Graduate Advising, Reinforcement Learning]
 ---
 
 ## Overview
 
-I am building a research group at BYU and recruiting graduate students to it. The work centers on sequential decision making where the usual assumptions fail — partial observability, delayed feedback, confounded data, and actions that cannot be taken back.
+I am building the [ADEPT Lab](https://adept-lab.cs.byu.edu/) at BYU and recruiting graduate students. Our work focuses on sequential decision making in settings where standard RL assumptions break down: partial observability, delayed feedback, confounded observational data, and irreversible actions.
 
-I advise students to become researchers who can pick their own problems, not assistants who execute mine. That means handing over questions early and pushing you to defend your own choices about what is worth pursuing.
+My goal as an advisor is to help you grow into an independent researcher who can pick and scope your own problems, rather than someone who just executes tasks I hand you. Early on I will help you get started on a concrete question, and over time you will take on more of the framing and direction yourself.
 
-My job is to help you think concretely about the problem in front of you: to say precisely what you are claiming, what would show it false, and what you would have to measure to know either way. That habit is what I am actually teaching.
-
-The other half is getting you to enjoy the process rather than only the results. Most of research is things not working, and a career built on external validation makes those stretches miserable. I would rather you chase a question you genuinely want the answer to. Publications follow from that more reliably than the reverse. I wrote about this at more length in [Returning to Academia](/returning-to-academia/).
-
-<br>
+Day to day, most of our work together is about getting concrete: stating clearly what you are claiming, figuring out what would show it false, and deciding what you actually need to measure to know either way. I also care a lot about enjoying the process. Most of research is things failing or behaving unexpectedly, and chasing a question you genuinely want answered makes those stretches much more worthwhile. I wrote more about how I think about this in [Returning to Academia](/returning-to-academia/).
 
 ## What we work on
 
-- **Offline reinforcement learning** — learning to act from fixed datasets, including when the data records only what someone already chose to do
-- **Irreversibility and risk** — identifying states from which good outcomes are no longer reachable, and acting early enough to matter
-- **Delayed and unreliable feedback** — credit assignment when outcomes arrive late, or when the signal you train on is a fallible stand-in
-- **Structured action spaces** — decisions composed of many interacting parts, where enumeration is not an option
-- **Clinical and scientific decision making** — the applied settings that generate these problems in the first place
+- **Offline reinforcement learning:** learning to act from fixed datasets, including when the data only reflects what someone previously chose to do.
+- **Irreversibility and risk:** identifying states where bad outcomes are already locked in and acting early enough to avoid them.
+- **Delayed and unreliable feedback:** credit assignment when outcomes arrive late or when training signals are noisy proxies.
+- **Structured action spaces:** decisions made of many interacting components where enumerating all joint actions is infeasible.
+- **Clinical and scientific decision making:** applied domains that motivate these methodological problems.
 
-See the [research overviews](/research) for the specific themes and the prior work behind them.
-
-<br>
+See the [research overviews](/research/) for active themes and related prior work.
 
 ## How I advise
 
-**Weekly one-on-one meetings.** Your project, your agenda. I come prepared to argue with you about it.
+**Weekly one-on-one meetings.** We meet each week to go over your progress, sticking points, and next steps. You set the agenda and bring what you want to work through, and I will push on your assumptions and help sharpen the approach.
 
-**Problem selection is taught, not assigned.** Early on I will hand you a scoped question. Over time you take on more of the choosing, because deciding what to work on is the skill that outlasts any particular technique.
+**Learning to choose problems.** Early in your degree I will suggest scoped starting questions. As you build confidence, you will take increasing ownership over what to work on next.
 
-**Your development is the point.** The measure I care about is how much stronger a researcher you are when you leave than when you arrived — not how much my publication list grew while you were here. When those two pull in different directions, I will side with the first.
+**Focus on your growth.** What I care about most is how much stronger a researcher you are when you graduate than when you arrived. When your long-term development and a short-term paper deadline pull in different directions, I will prioritize your development.
 
-**Write early and often.** Not just at submission time. Writing is how you find out whether you understand what you are claiming.
+**Write early.** Writing rough notes, problem statements, and short experiment summaries along the way helps surface gaps in an argument long before a paper deadline.
 
-**Negative results get reported.** If an experiment kills a hypothesis, that is progress and we treat it as such. I would rather find out in week three than month six.
+**Report negative results.** If an experiment rules out a hypothesis, that is useful progress and we treat it that way. I would much rather learn something does not work in week three than in month six.
 
-**Reproducibility from the start.** Organized code, tracked experiments, results someone else can regenerate. This is not bureaucracy; it is what makes the third year of a PhD survivable.
+**Reproducible habits.** Keep code organized, track experiments cleanly, and make sure results can be regenerated later. Good habits early on save a lot of grief in the later years of a PhD.
 
-**Explicit career conversations.** Academia and industry are both legitimate destinations, and I have worked in both. I will help you prepare for the one you actually want rather than the one that reflects well on me.
+**Open career conversations.** Both academia and industry are solid paths, and I have spent time in both. Tell me what you are aiming for and I will help you prepare for it.
 
-**Sustainable pace.** I have worked at the frontier under permanent deadline pressure and know what it costs. Ambitious research does not require running yourself into the ground, and I will not ask you to.
-
-<br>
+**Sustainable pace.** I have worked in fast-moving industry settings under constant deadline pressure and know what burnout looks like. Ambitious research takes steady effort over years, so I expect us to keep a sustainable pace.
 
 ## What I look for
 
-- Genuine interest in decision making under uncertainty, and some evidence of it
-- Strong programming ability — you will implement things, not just describe them
-- Mathematical maturity in probability, linear algebra, and optimization
-- Willingness to work on problems where the right formulation is not yet known
-- Directness. I would rather hear that an approach is not working than discover it later.
-- Interest in the reasoning itself, not just the result — telling a correct argument from a merely fluent one is increasingly the scarce skill.
+- Genuine curiosity about sequential decision making under uncertainty
+- Solid programming skills and comfort implementing and debugging experiments
+- Mathematical background in probability, linear algebra, and optimization
+- Comfort working on open-ended problems where the right formulation is still unclear
+- Directness about what is and is not working in your experiments
+- Care about whether an argument actually holds up, beyond whether the results look tidy
 
-Prior publications are not a requirement. Curiosity and persistence matter more, and I can teach the rest.
-
-<br>
+Prior publications are not required. Curiosity, persistence, and willingness to learn matter much more.
 
 ## Prospective students
 
-**Applying to BYU CS.** Mention my name and your interests in your application, and email me separately. I read what students send me.
+**Applying to BYU CS.** Mention my name and your research interests in your application, and feel free to send me a short email as well.
 
-**Already at BYU.** Come talk to me. Reading-group participation and small projects are the usual entry points, and both are open.
+**Already at BYU.** Come talk to me or drop by our reading group. Small initial projects are a common way to get started.
 
-**What to send.** A short email covering your background, one or two problems that interest you and why, and what you are hoping to get out of a PhD. Concrete beats polished — a paragraph about a specific question tells me far more than a list of coursework.
+**What to include.** Send a brief note with your background, one or two questions you find interesting and why, and what you hope to get out of graduate school. A short paragraph about a specific problem tells me much more than a list of coursework.
 
 Contact: [tkillian@cs.byu.edu](mailto:tkillian@cs.byu.edu)
 
-<br>
-
 ## Related
 
-I also mentor [undergraduate researchers](/teaching/undergraduate-research-mentorship/), and several projects are structured so that undergraduate and graduate students work on adjacent pieces of the same question.
+I also mentor [undergraduate researchers](/teaching/undergraduate-research-mentorship/), and many projects pair undergraduate and graduate students on related parts of the same problem.

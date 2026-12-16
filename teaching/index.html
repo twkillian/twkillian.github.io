@@ -4,34 +4,30 @@ title: Teaching
 ---
 <section class="section">
   <div class="container">
-    <h1 style="text-align: center; margin-bottom: 1rem;">Teaching</h1>
-    <p style="text-align: center; color: var(--text-light); margin-bottom: 3rem;">
-      <a href="/" style="color: var(--light-blue);">&larr; Back to Home</a>
-    </p>
+    <header class="page-header">
+      <h1>Teaching</h1>
+      <p class="section-subtitle" style="margin-bottom: 0;">
+        Courses, advising, and mentorship in machine learning and reinforcement learning.
+      </p>
+    </header>
 
-    <p style="text-align: center; color: var(--text-light); margin-bottom: 3rem; font-size: 1.05rem;">
-      Courses, mentorship, and educational materials in machine learning and reinforcement learning.
-    </p>
-
-    <!-- Teaching Activities Grid -->
     {% comment %} Pinned items first via `order:`; anything without it appends by date. {% endcomment %}
     {% assign all_teaching = site.teaching | sort: 'order', 'last' %}
     <div class="blog-grid">
       {% for item in all_teaching %}
       <article class="blog-card">
         <div class="blog-card-content">
-          <div class="blog-card-date">{{ item.status }}</div>
-          <h2 class="blog-card-title" style="text-align: left;">
+          {% if item.status %}<div class="blog-card-date">{{ item.status }}</div>{% endif %}
+          <h2 class="blog-card-title">
             <a href="{{ item.url | prepend: site.baseurl }}">{% if item.card_title %}{{ item.card_title }}{% else %}{{ item.title }}{% endif %}</a>
           </h2>
           <p class="blog-card-excerpt">
-            {% if item.summary %}{{ item.summary | truncatewords: 32 }}{% else %}{{ item.content | strip_html | truncatewords: 30 }}{% endif %}
+            {% if item.summary %}{{ item.summary }}{% else %}{{ item.content | strip_html | truncatewords: 28 }}{% endif %}
           </p>
-          <a href="{{ item.url | prepend: site.baseurl }}" class="btn btn-outline">Learn More</a>
+          <a href="{{ item.url | prepend: site.baseurl }}" class="card-link">Learn more &rarr;</a>
         </div>
       </article>
       {% endfor %}
     </div>
-
   </div>
 </section>

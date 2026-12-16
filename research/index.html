@@ -4,19 +4,18 @@ title: Research
 ---
 <section class="section">
   <div class="container">
-    <h1 style="text-align: center; margin-bottom: 1rem;">Research</h1>
-    <p style="text-align: center; color: var(--text-light); margin-bottom: 3rem;">
-      <a href="/" style="color: var(--light-blue);">&larr; Back to Home</a>
-    </p>
+    <header class="page-header">
+      <h1>Research</h1>
+    </header>
 
-    <div style="max-width: 780px; margin: 0 auto 3.5rem; color: var(--text-light); font-size: 1.05rem; line-height: 1.75;">
+    <div class="page-intro">
       <p>
         My research addresses sequential decision making under partial observability, delayed feedback, and
         confounded observational data, with an emphasis on settings where actions are not reversible. Application
         areas include clinical decision making, automated scientific discovery, and foundation model reasoning.
       </p>
       <p>
-        The four areas below list the active themes within each, along with the prior work they build on.
+        The four areas below list active themes within each direction alongside related prior work.
       </p>
     </div>
 
@@ -26,31 +25,23 @@ title: Research
       {% for item in all_research %}
       <article class="blog-card">
         <div class="blog-card-content">
-          <div class="blog-card-date">{{ item.status }}</div>
-          <h2 class="blog-card-title" style="text-align: left;">
+          <h2 class="blog-card-title">
             <a href="{{ item.url | prepend: site.baseurl }}">{% if item.card_title %}{{ item.card_title }}{% else %}{{ item.title }}{% endif %}</a>
           </h2>
           <p class="blog-card-excerpt">
-            {% if item.summary %}{{ item.summary }}{% else %}{{ item.content | strip_html | truncatewords: 30 }}{% endif %}
+            {% if item.summary %}{{ item.summary }}{% else %}{{ item.content | strip_html | truncatewords: 28 }}{% endif %}
           </p>
-          {% if item.tags %}
-          <div style="margin-top: 1rem; margin-bottom: 1rem;">
-            {% for tag in item.tags %}
-              <span style="display: inline-block; margin: 0.2rem 0.2rem 0.2rem 0; padding: 0.3rem 0.65rem; background-color: var(--secondary-bg); color: var(--navy); border-radius: 4px; font-size: 0.8rem;">{{ tag }}</span>
-            {% endfor %}
-          </div>
-          {% endif %}
-          <a href="{{ item.url | prepend: site.baseurl }}" class="btn btn-outline">Learn More</a>
+          <a href="{{ item.url | prepend: site.baseurl }}" class="card-link">Learn more &rarr;</a>
         </div>
       </article>
       {% endfor %}
     </div>
 
-    <div style="max-width: 780px; margin: 3.5rem auto 0; text-align: center; color: var(--text-light);">
+    <div class="page-footer-note">
       <p>
-        A complete list is available on the <a href="/publications" style="color: var(--light-blue);">Publications</a> page.
+        A complete list of papers is available on the <a href="/publications/">Publications</a> page.
         For inquiries about collaboration or student positions,
-        <a href="mailto:tkillian@cs.byu.edu" style="color: var(--light-blue);">get in touch</a>.
+        <a href="mailto:tkillian@cs.byu.edu">send me an email</a>.
       </p>
     </div>
   </div>

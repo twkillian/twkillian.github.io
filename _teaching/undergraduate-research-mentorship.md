@@ -1,83 +1,54 @@
 ---
-# Layout: Use "teaching" for teaching posts
 layout: teaching
-
-# Title: The title of your teaching activity
 title: "Undergraduate Research Mentorship"
 card_title: "Undergraduate<br>Research Mentorship"
-
-# Order: Explicit display order on listings (lower shows first)
 order: 3
-
-# Date: Used for sorting (YYYY-MM-DD format)
 date: 2026-08-01
-
-# Status: Display text like "Ongoing", "Planned", "2020-2023", etc.
 status: "Recruiting"
-
-# Summary: Shown on listing cards
-summary: "BYU Undergraduates take on real open questions, not literature summaries — and build new methods to directly address the research problems they face."
-
-# Tags: List of tags to categorize the teaching activity
+summary: "BYU undergraduates take on scoped, open research questions in reinforcement learning and build new methods to test their ideas."
 tags: [Research Mentorship, Undergraduate, Reinforcement Learning]
 ---
 
 ## Overview
 
-I take BYU undergraduates into my research group and give them real problems. Not literature summaries or data cleaning for someone else's paper — a question nobody has answered yet, scoped so that a motivated student can make progress on it in a semester or two.
+I work with BYU undergraduates in the [ADEPT Lab](https://adept-lab.cs.byu.edu/) on real open questions scoped so a motivated student can make meaningful progress over a semester or two. Some projects start by stress-testing an existing method to understand where it breaks; others involve designing and implementing a new approach from scratch. Either way, your experiments directly inform what the group works on next.
 
-I was an undergraduate at BYU myself, and the mentorship I got here is a large part of why I came back. BYU students are talented and genuinely hungry to do something worthwhile, and I intend to build my group around that. Some projects begin by pushing an established method until it breaks; others call for building something that does not exist yet, and I would like to develop those methods together. Either way the results genuinely determine what the group does next.
+I was an undergraduate at BYU myself, and the mentorship I received here is a big part of why I came back. Having worked across several academic and industry research groups since then, I also want to help students get a clear picture of what graduate school, research careers, and fellowships look like and how to prepare for them.
 
-Part of what I want to offer is a clearer sense of what is actually within reach. Having worked at several world-class institutions, I can tell you which opportunities are realistic and what it takes to get there.
-
-<em> Note: I am a strong believer in the value of undergraduate research and that it is best done in-person. At this time I am only able to support BYU undergraduates who are on campus. </em>
-
-<br>
+*Note: I believe undergraduate research works best in person, so I am currently only able to advise BYU undergraduates on campus.*
 
 ## What you will do
 
-- **Own a question.** You get a specific, answerable question and the latitude to pursue it. I will tell you when I think you are heading somewhere unproductive, but the project is yours to run.
-- **Build the instrument.** Most projects begin by constructing the environment or harness that makes a question measurable. This is the part students underestimate and the part that teaches the most.
-- **Read deliberately.** Two or three papers properly, not twenty superficially. We discuss them.
-- **Report honestly.** Negative results are results. A well-run experiment that kills a hypothesis has done its job, and I would rather learn that in week three than month six.
-- **Write it up.** Every project ends in writing, whether or not it becomes a paper.
-
-<br>
+- **Own a scoped question:** You will take on a concrete research question with room to explore it. I will step in if you are heading down a dead end, while giving you space to run the project.
+- **Build the testbed:** Many projects start by setting up the environment, dataset pipeline, or evaluation harness needed to measure a question reliably.
+- **Read carefully:** We focus on understanding two or three key papers thoroughly and discussing their assumptions, rather than skimming dozens.
+- **Report honest results:** Experiments that disprove an idea are still useful progress. I would always rather hear that an approach failed in week three than discover it months later.
+- **Write it up:** Every project ends with a short written report or research note, whether or not it turns into a paper submission.
 
 ## How I mentor
 
-I meet with research students weekly, one-on-one. Between meetings you should expect to be unstuck enough to make progress and stuck often enough to have something to bring.
+We meet weekly, one-on-one. My aim is to give you a compact, genuinely open problem, let you wrestle with it long enough to build your own intuition, and check in before you stay stuck for too long. If I am giving too much or too little guidance, tell me.
 
-My general approach: give you the smallest problem that is still genuinely open, let you struggle with it long enough to develop judgment, and intervene before the struggle becomes discouraging. Getting that timing right is most of the job. Tell me when I have it wrong.
-
-Most of what we do in those meetings is get concrete about the problem — what exactly are you claiming, what would show it false, and what would you have to measure to find out. Learning to ask that of your own ideas is the real skill, and it transfers to everything else you do.
-
-I will also be explicit about how research actually goes — that most experiments fail, that the first formulation of a question is usually the wrong one, and that revising it is progress rather than backtracking.
-
-<br>
+Most of our meetings center on making ideas concrete: what exactly are you claiming, what evidence would convince you it is wrong, and what experiment should we run next? We will also talk plainly about how research usually goes. Most experiments fail on the first try, and revising your initial formulation as you learn more is normal.
 
 ## What I look for
 
-You do not need prior research experience. You do need:
+You do not need prior research experience, though you will need:
 
-- **Python fluency.** You will be reading and modifying code from day one.
-- **Comfort with the math you have.** Linear algebra and probability at the level of the standard courses. Gaps are workable; unwillingness to close them is not.
-- **Persistence.** Research is mostly things not working. The students who do well are the ones who find that interesting rather than demoralizing.
-- **Honesty about results.** Report what happened, including when it undercuts the hypothesis.
-- **Curiosity that is yours.** The best reason to do research is that you want to know the answer. Résumé-building alone tends to run out partway through a hard project.
+- **Python fluency:** You will be reading, writing, and debugging code from the start.
+- **Core math comfort:** Standard undergraduate linear algebra and probability. Missing a topic here and there is fine as long as you are willing to learn it as needed.
+- **Persistence:** Research involves plenty of troubleshooting and unexpected results, so patience with debugging goes a long way.
+- **Honesty about results:** Report what actually happened, especially when it cuts against what you hoped to see.
+- **Genuine curiosity:** Wanting to know the answer to a problem carries you much further through a tough project than doing research just for a line on a resume.
 
-Coursework in machine learning or RL helps but is not required. If you have taken CS 401R, that is a good signal, and if you are taking it now, come talk to me before it ends.
-
-<br>
+Coursework in machine learning or reinforcement learning helps, though it is not required. If you have taken CS 401R (or are taking it now), come talk to me.
 
 ## Getting started
 
-Email me with a short note covering what you have taken, what you are curious about, and roughly how many hours a week you can commit. A specific paragraph about a problem that interests you is far more useful than a polished résumé.
+Email me at [tkillian@cs.byu.edu](mailto:tkillian@cs.byu.edu) with a brief note covering courses you have taken, a topic or question you are curious about, and roughly how many hours a week you can commit. A short paragraph about a problem that interests you is much more helpful than a polished resume.
 
-If you are earlier on and not sure whether research suits you, say so — that is a reasonable thing to find out, and a semester on a small project is a cheap way to learn it.
-
-<br>
+If you are earlier in your degree and just want to find out whether research appeals to you, say so. Spending a semester on a small project is a good, low-risk way to test the waters.
 
 ## Credit and funding
 
-Projects can be arranged for research credit, and funded positions are possible depending on the project and available support. Raise it when we talk; the arrangement should not be what determines whether you can participate.
+Projects can be set up for undergraduate research credit, and paid positions are sometimes available depending on the project and current funding. Bring it up when we meet so we can figure out an arrangement that works for you.

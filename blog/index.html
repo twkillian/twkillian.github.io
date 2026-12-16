@@ -4,12 +4,12 @@ title: Musings and Reflections
 ---
 <section class="section blog-section">
   <div class="container">
-    <h1 style="text-align: center; margin-bottom: 1rem;">Musings and Reflections</h1>
-    <p style="text-align: center; color: var(--text-light); margin-bottom: 3rem;">
-      <a href="/" style="color: var(--light-blue);">&larr; Back to Home</a>
-      <span style="margin: 0 1rem;">|</span>
-      <a href="{{ "/feed.xml" | prepend: site.baseurl }}" style="color: var(--light-blue);" title="Subscribe via RSS"><i class="fa fa-rss"></i> Subscribe</a>
-    </p>
+    <header class="page-header">
+      <h1>Musings and Reflections</h1>
+      <p class="page-back" style="margin-bottom: 0;">
+        <a href="{{ "/feed.xml" | prepend: site.baseurl }}" title="Subscribe via RSS"><i class="fa fa-rss"></i> Subscribe via RSS</a>
+      </p>
+    </header>
 
     {% if site.posts.size > 0 %}
     <div class="blog-grid">
@@ -24,19 +24,16 @@ title: Musings and Reflections
             <a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
           </h2>
           <p class="blog-card-excerpt">
-            {{ post.content | strip_html | truncatewords: 30 }}
+            {{ post.content | strip_html | truncatewords: 26 }}
           </p>
-          <a href="{{ post.url | prepend: site.baseurl }}" class="btn btn-outline">Read More</a>
+          <a href="{{ post.url | prepend: site.baseurl }}" class="card-link">Read more &rarr;</a>
         </div>
       </article>
       {% endfor %}
     </div>
     {% else %}
     <div class="blog-placeholder">
-      <p style="font-size: 1.125rem; color: var(--text-dark);">
-        <strong>Coming Soon!</strong><br>
-        No blog posts yet. Check back soon for insights from my research and experiences.
-      </p>
+      <p><strong>No posts yet. Check back soon.</strong></p>
     </div>
     {% endif %}
 

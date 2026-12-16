@@ -48,7 +48,7 @@
     - title: "Concise Reasoning in the Lens of Lagrangian Optimization"
       authors: "Chengqian Gao, Haonan Li, <strong>Taylor W. Killian</strong>, Jianshu She, Renxi Wang, Liqun Ma, Zhoujun Cheng, Shibo Hao, Zhiqiang Xu"
       venue: "NeurIPS 2026"
-      description: "PALU is a pragmatic optimization strategy that streamlines LLM reasoning by treating concision as a mathematical trade-off between output length and accuracy. It successfully reduces response length by 65% while boosting performance across various domains and model scales, proving that shorter, more focused reasoning chains can actually be more effective."
+      description: "Frames concise LLM reasoning as a Lagrangian trade-off between response length and accuracy, cutting response length by 65% while improving accuracy across domains and model scales."
       links:
         - text: "Paper"
           url: "https://arxiv.org/abs/2510.10168"
@@ -70,7 +70,7 @@
     - title: "LARK: Learnability-Grounded Trajectory Selection for Efficient Reasoning Distillation"
       authors: "Tianrun Yu, Kaixiang Zhao, Chih-Chun Chen, Amanda Hughes, <strong>Taylor W. Killian</strong>, Fenglong Ma, Weitong Zhang, Porter Jenkins"
       venue: "NeurIPS 2026"
-      description: "LARK introduces a principled approach to distillation that focuses on selecting teacher-generated reasoning trajectories based on what the student can actually learn from, rather than relying on heuristics like quality or confidence. By characterizing trajectory learnability through how quickly it reduces training loss and balancing this with distributional coverage, we achieve consistent improvements in reasoning distillation across multiple models and tasks."
+      description: "Selects teacher reasoning trajectories for distillation based on how quickly they reduce student training loss, balanced with distributional coverage, rather than quality or confidence heuristics."
       links:
         - text: "Paper"
           url: "https://arxiv.org/abs/2605.30651"
@@ -81,7 +81,7 @@
     - title: "Efficient Agentic Reasoning Through Self-Regulated Simulative Planning"
       authors: "Mingkai Deng, Jinyu Hou, Lara Sá Neves, Varad Pimpalkhute, <strong>Taylor W. Killian</strong>, Zhengzhong Liu, Eric P. Xing"
       venue: "arXiv pre-print"
-      description: "We present SR²AM, which decomposes AI agent decision-making into simulative reasoning (planning via world model predictions), self-regulation (deciding when to plan), and reactive execution (handling actions). By planning only when necessary rather than always relying on extended reasoning chains, our approach achieves competitive performance with much larger models while using 25.8-95.3% fewer reasoning tokens."
+      description: "Decomposes agent decision making into world-model simulative planning, self-regulation over when to plan, and reactive execution, matching larger models while using 25.8–95.3% fewer reasoning tokens."
       links:
         - text: "Paper"
           url: "https://arxiv.org/abs/2605.22138"
@@ -92,7 +92,7 @@
     - title: "Behavior Cue Reasoning: Monitorable Reasoning Improves Efficiency and Safety through Oversight"
       authors: "Christopher Z. Cui, <strong>Taylor W. Killian</strong>, Prithviraj Ammanabrolu"
       venue: "arXiv pre-print"
-      description: "We introduce Behavior Cue Reasoning, which trains LLMs to emit special token sequences before specific behaviors, making their reasoning more transparent and controllable. This approach enables weaker monitors to prune up to 50% of wasted reasoning tokens and, in safety-constrained environments, recovers safe actions from 80% of traces that would otherwise fail, boosting success rates from 46% to 96% with no performance cost."
+      description: "Trains LLMs to emit special token sequences before specific reasoning behaviors so lightweight monitors can prune up to 50% of wasted tokens and recover safe actions from 80% of otherwise failing traces."
       links:
         - text: "Paper"
           url: "https://arxiv.org/abs/2605.07021"
@@ -103,16 +103,13 @@
     - title: "From Reasoning Traces to Reusable Modules: Reinforcement Learning for Compositional Generalization in Language Model Reasoning"
       authors: "Lingjing Kong, Xin Liu, Guangyi Chen, Martin Q. Ma, Xiangchen Song, Yuekai Sun, Mikhail Yurochkin, <strong>Taylor W. Killian</strong>, Ruslan Salakhutdinov, Kun Zhang, Eric P. Xing, Zhengzhong Liu"
       venue: "ICML 2026"
-      description: "We demonstrate that RL enables LLMs to achieve compositional generalization by extracting and recombining reusable atomic modules from reasoning traces. Our theoretical framework shows RL's exploratory nature provides the coverage needed to identify latent structure, while experiments confirm that training on compound traces yields stronger generalization than isolated modules alone."
-      links:
-        - text: "Paper"
-          url: "#"
+      description: "Shows theoretically and empirically that RL exploration provides the coverage needed to identify reusable atomic modules in reasoning traces, and that training on compound traces generalizes better than training on isolated modules."
       featured: true
 
     - title: "IsoCompute Playbook: Optimally Scaling Sampling Compute for LLM RL"
       authors: "Zhoujun Cheng, Yutao Xie, Yuxiao Qu, Amrith Setlur, Shibo Hao, Varad Pimpalkhute, Tongtong Liang, Feng Yao, Zhengzhong Liu, Eric Xing, Virginia Smith, Ruslan Salakhutdinov, Zhiting Hu, <strong>Taylor W. Killian</strong>, Aviral Kumar"
       venue: "ICML 2026"
-      description: "We establish scaling laws for LLM Reinforcement Learning by identifying how to optimally allocate compute across parallel rollouts, problem batch size, and update steps. It reveals that increasing parallel rollouts per problem is the primary driver of performance—improving solution quality for easy tasks and coverage for hard ones—while providing practical rules for compute-efficient post-training."
+      description: "Establishes scaling laws for allocating LLM RL compute across parallel rollouts, problem batch size, and update steps, finding that parallel rollouts per problem are the primary driver of performance."
       links:
         - text: "Website"
           url: "https://compute-optimal-rl-llm-scaling.github.io/"
@@ -123,7 +120,7 @@
     - title: "Improving and Accelerating Offline RL in Large Discrete Action Spaces with Structured Policy Initialization"
       authors: "Matt Landers, <strong>Taylor W. Killian</strong>, Tom Hartvigsen, Afsaneh Doryab"
       venue: "ICLR 2026"
-      description: "SPIN is a two-stage framework that optimizes reinforcement learning in complex combinatorial spaces by first pre-training an Action Structure Model to learn valid action patterns and then training lightweight heads for control. This approach significantly improves performance and stability, outperforming current methods by up to 39% in rewards while achieving convergence up to $12.8\\times$ faster."
+      description: "Two-stage offline RL framework for large discrete action spaces that pretrains an action structure model on valid action patterns before training lightweight control heads, improving rewards by up to 39% and converging up to 12.8&times; faster."
       links:
         - text: "Paper"
           url: "/papers/SPIN_LandersKillianHartvigsenDoryab_ICLR26.pdf"
@@ -137,7 +134,7 @@
     - title: "K2-V2: A 360-Open, Reasoning-Enhanced LLM"
       authors: "K2 Team, Institute of Foundation Models"
       venue: "MBZUAI IFM Technical Report"
-      description: "K2-V2 is a fully open-source 360-billion parameter LLM designed as a high-performance foundation for complex reasoning, knowledge retrieval, and tool use. By releasing its complete training history and data, the model provides a transparent, \"reasoning-centric\" base that rivals leading open-weight models like Qwen2.5-72B and approaches the performance of much larger systems."
+      description: "An open-source 360B-parameter reasoning-focused base model released with its full training history and data, competitive with strong open-weight models on reasoning, retrieval, and tool use."
       links:
         - text: "Website"
           url: "https://ifm.ai/k2/"
@@ -154,7 +151,7 @@
     - title: "SAINT: Attention-Based Policies for Discrete Combinatorial Action Spaces"
       authors: "Matt Landers, <strong>Taylor W. Killian</strong>, Tom Hartvigsen, Afsaneh Doryab"
       venue: "arXiv pre-print"
-      description: "SAINT is a novel policy architecture that uses Transformers to model combinatorial action spaces as unordered sets, capturing complex sub-action dependencies via self-attention. This permutation-invariant approach significantly outperforms traditional baselines in environments with up to $1.35 \\times 10^{18}$ possible actions by improving sample efficiency and joint behavior modeling."
+      description: "Models discrete combinatorial action spaces as unordered sets using self-attention to capture sub-action dependencies, scaling to environments with up to 1.35 &times; 10<sup>18</sup> joint actions."
       links:
         - text: "Paper"
           url: "https://arxiv.org/abs/2505.12109"
@@ -165,7 +162,7 @@
     - title: "BraVE: Offline Reinforcement Learning for Discrete Combinatorial Action Spaces"
       authors: "Matt Landers, <strong>Taylor W. Killian</strong>, Hugo Barnes, Tom Hartvigsen, Afsaneh Doryab"
       venue: "NeurIPS 2025"
-      description: "BraVE addresses the computational challenges of high-dimensional, discrete action spaces in offline RL by using tree-structured traversal to capture sub-action dependencies efficiently. This approach enables the evaluation of a linear number of joint actions, outperforming existing methods by up to 20x in complex environments."
+      description: "Handles large discrete combinatorial action spaces in offline RL via tree-structured traversal, capturing sub-action dependencies while evaluating a linear number of joint actions (up to 20&times; gains over prior methods)."
       links:
         - text: "Website"
           url: "https://neurips.cc/virtual/2025/loc/san-diego/poster/118272"
@@ -178,7 +175,7 @@
     - title: "Revisiting Reinforcement Learning for LLM Reasoning from A Cross-Domain Perspective"
       authors: "Zhoujun Cheng, Shibo Hao, Tianyang Liu, Fan Zhou, Yutao Xie, Feng Yao, Yuexin Bian, Yonghao Zhuang, Nilabjo Dey, Yuheng Zha, Yi Gu, Kun Zhou, Yuqi Wang, Yuan Li, Richard Fan, Jianshu She, Chengqian Gao, Abulhair Saparov, Haonan Li, <strong>Taylor W. Killian</strong>, Mikhail Yurochkin, Zhengzhong Liu, Eric P. Xing, Zhiting Hu"
       venue: "NeurIPS 2025"
-      description: "Reinforcement learning has emerged as a promising approach to improve large language model reasoning, yet most open efforts focus narrowly on math and code, limiting our understanding of its broader applicability to general reasoning. We introduce Guru, a curated RL reasoning corpus spanning six reasoning domains."
+      description: "Introduces Guru, an RL reasoning corpus spanning six domains (math, code, science, logic, simulation, and tabular tasks), showing that several widely cited LLM RL findings are domain-specific."
       links:
         - text: "Website"
           url: "https://guru-reasoning.github.io/"
@@ -195,7 +192,7 @@
     - title: "K2-Think: A Parameter-Efficient Reasoning System"
       authors: "Zhoujun Cheng, Richard Fan, Shibo Hao, <strong>Taylor W. Killian</strong>, Haonan Li, Suqi Sun, Hector Ren, Alexander Moreno, Daqian Zhang, Tianjun Zhong, Yuxin Xiong, Yuanzhe Hu, Yutao Xie, Xudong Han, Yuqi Wang, Varad Pimpalkhute, Yonghao Zhuang, Aaryamonvikram Singh, Xuezhi Liang, Anze Xie, Jianshu She, Desai Fan, Chengqian Gao, Liqun Ma, Mikhail Yurochkin, John Maggs, Xuezhe Ma, Guowei He, Zhiting Hu, Zhengzhong Liu, Eric P. Xing"
       venue: "MBZUAI IFM Technical Report"
-      description: "K2-Think is a parameter-efficient 32B model that rivals much larger systems by combining long chain-of-thought training with advanced test-time computation techniques. It achieves state-of-the-art reasoning performance in math, code, and science while delivering ultra-fast inference speeds of over 2,000 tokens per second."
+      description: "A 32B reasoning system pairing long chain-of-thought training with test-time compute, matching much larger models across math, code, and science benchmarks at over 2,000 tokens per second."
       links:
         - text: "Website"
           url: "https://www.k2think.ai/"
@@ -267,17 +264,11 @@
     - title: "Continuous Time Evidential Distributions for Processing Irregular Time Series"
       authors: "<strong>Taylor W. Killian</strong>, Ava Amini"
       venue: "Learning from Time Series for Health Workshop at NeurIPS"
-      links:
-        - text: "Paper"
-          url: "#"
       featured: false
 
     - title: "Identifying Disparities in Sepsis Treatment using Inverse Reinforcement Learning"
       authors: "Hyewon Jeong, <strong>Taylor W. Killian</strong>, Sanjat Kanjilal, Siddharth Nayak, Marzyeh Ghassemi"
       venue: "WiML: Women in Machine Learning and RL4RealLife workshops at NeurIPS"
-      links:
-        - text: "Paper"
-          url: "#"
       featured: false
 
     - title: "Counterfactually Guided Policy Transfer in Clinical Settings"
@@ -310,13 +301,13 @@
 - year: 2020
   papers:
     - title: "An Empirical Study of Representation Learning for Reinforcement Learning in Healthcare"
-      authors: "<strong>Taylor W. Killian</strong>, Haoran Zhang, Jayakumar Subramanian, Mehdi Fatemi, Maryzeh Ghassemi"
+      authors: "<strong>Taylor W. Killian</strong>, Haoran Zhang, Jayakumar Subramanian, Mehdi Fatemi, Marzyeh Ghassemi"
       venue: "ML4H: Machine Learning for Health Workshop at NeurIPS"
       links:
         - text: "Paper"
-          url: "papers/KillianZhangSubramanianFatemiGhassemi_2020ML4H.pdf"
+          url: "/papers/KillianZhangSubramanianFatemiGhassemi_2020ML4H.pdf"
         - text: "Poster"
-          url: "papers/KillianZhangSubramanianFatemiGhassemi_2020ML4H_poster.pdf"
+          url: "/papers/KillianZhangSubramanianFatemiGhassemi_2020ML4H_poster.pdf"
         - text: "Code"
           url: "https://github.com/MLforHealth/rl_representations/"
       featured: false

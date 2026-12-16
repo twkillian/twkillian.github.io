@@ -1,6 +1,6 @@
 title: Taylor W. Killian
 description: > # this means to ignore newlines until "baseurl:"
-  Personal research webiste for Taylor W. Killian
+  Personal academic website for Taylor W. Killian
 permalink: ':title/'
 baseurl: # the subpath of your site, e.g. /blog
 url: "https://twkillian.github.io" # the base hostname & protocol for your site, e.g. http://example.com
@@ -9,7 +9,7 @@ site-twitter: "https://twitter.com/tw_killian" #if your site has a twitter accou
 # Author Settings
 author: Taylor W. Killian # add your name
 author-img: TKillian_Headshot.jpg # add your photo
-about-author: Senior Research Scientist # add description
+about-author: Assistant Professor of Computer Science, BYU
 twitter: tw_killian # add your Twitter handle
 github: twkillian # add your Github handle
 googlescholar: xA3RcaUAAAAJ&hl=en #Google Scholar
