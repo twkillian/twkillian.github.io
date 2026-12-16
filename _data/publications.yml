@@ -14,8 +14,12 @@
       venue: "arXiv pre-print"
       description: "CriticOPD uses a teacher's critique of student errors to restore recoverability in on-policy distillation, improving reasoning performance across two Qwen3 students and six mathematical reasoning benchmarks."
       links:
+        - text: "Website"
+          url: "https://kzhao5.github.io/CriticOPD-website/"
         - text: "Paper"
           url: "https://arxiv.org/abs/2610.20572"
+        - text: "Code"
+          url: "https://github.com/kzhao5/CriticOPD"
       featured: false
 
     - title: "REVO: Rollout-Efficient Off-Policy Distillation via Variance-Guided Reuse"
@@ -25,6 +29,8 @@
       links:
         - text: "Paper"
           url: "https://arxiv.org/abs/2609.37500"
+        - text: "Code"
+          url: "https://github.com/UNCSciML/REVO"
       featured: false
 
     - title: "An RL View of OPD: Least Square Policy Distillation for Sample-Efficient LLM Reasoning"
@@ -34,6 +40,8 @@
       links:
         - text: "Paper"
           url: "https://arxiv.org/abs/2609.35505"
+        - text: "Code"
+          url: "https://github.com/UNCSciML/LSPD"
       featured: false
 
     - title: "Rethinking Training-Inference Mismatch in LLM Reinforcement Learning: Where It Arises and How to Correct It"
@@ -41,8 +49,12 @@
       venue: "arXiv pre-print"
       description: "We characterize the mismatch between inference and training engines in reinforcement learning for language models and introduce calibrated importance sampling to control its effect on policy updates with bounded error."
       links:
+        - text: "Website"
+          url: "https://kzhao5.github.io/CIS-website/"
         - text: "Paper"
           url: "https://arxiv.org/abs/2609.32444"
+        - text: "Code"
+          url: "https://github.com/kzhao5/CIS-RL"
       featured: false
 
     - title: "Concise Reasoning in the Lens of Lagrangian Optimization"
@@ -50,8 +62,14 @@
       venue: "NeurIPS 2026"
       description: "Frames concise LLM reasoning as a Lagrangian trade-off between response length and accuracy, cutting response length by 65% while improving accuracy across domains and model scales."
       links:
+        - text: "Website"
+          url: "https://glorgao.github.io/PALU/"
         - text: "Paper"
           url: "https://arxiv.org/abs/2510.10168"
+        - text: "Code"
+          url: "https://github.com/glorgao/PALU"
+        - text: "Model"
+          url: "https://huggingface.co/glorgao/PALU-1.5B"
       featured: true
 
     - title: "When EOS Tokens Disagree: Understanding Length Inflation in On-Policy Distillation"
@@ -83,10 +101,14 @@
       venue: "arXiv pre-print"
       description: "Decomposes agent decision making into world-model simulative planning, self-regulation over when to plan, and reactive execution, matching larger models while using 25.8–95.3% fewer reasoning tokens."
       links:
+        - text: "Website"
+          url: "https://sailing-lab.github.io/sr2am-self-regulated-planning/"
         - text: "Paper"
           url: "https://arxiv.org/abs/2605.22138"
         - text: "Code"
           url: "https://github.com/sailing-lab/sr2am"
+        - text: "Models"
+          url: "https://huggingface.co/sailing-lab"
       featured: false
 
     - title: "Behavior Cue Reasoning: Monitorable Reasoning Improves Efficiency and Safety through Oversight"
@@ -97,13 +119,18 @@
         - text: "Paper"
           url: "https://arxiv.org/abs/2605.07021"
         - text: "Code"
-          url: "https://github.com/christopherzc/behavior-cues"
+          url: "https://github.com/pearls-lab/behavior-cues"
       featured: false
 
     - title: "From Reasoning Traces to Reusable Modules: Reinforcement Learning for Compositional Generalization in Language Model Reasoning"
       authors: "Lingjing Kong, Xin Liu, Guangyi Chen, Martin Q. Ma, Xiangchen Song, Yuekai Sun, Mikhail Yurochkin, <strong>Taylor W. Killian</strong>, Ruslan Salakhutdinov, Kun Zhang, Eric P. Xing, Zhengzhong Liu"
       venue: "ICML 2026"
       description: "Shows theoretically and empirically that RL exploration provides the coverage needed to identify reusable atomic modules in reasoning traces, and that training on compound traces generalizes better than training on isolated modules."
+      links:
+        - text: "Website"
+          url: "https://isxinliu.github.io/CompositionalReasoning/"
+        - text: "Paper"
+          url: "https://arxiv.org/abs/2606.18089"
       featured: true
 
     - title: "IsoCompute Playbook: Optimally Scaling Sampling Compute for LLM RL"
@@ -209,8 +236,12 @@
       venue: "ICML 2025"
       description: "We developed a robust autonomous driving agent, in simulation, via self-play at massive scale. This simulator was designed to run in extensively parallel settings where we could aggressively randomize each agent's physical and behavior characteristics and generate substantial amounts of experience."
       links:
+        - text: "Website"
+          url: "https://machinelearning.apple.com/research/robust-autonomy-emerges"
         - text: "Paper"
           url: "https://arxiv.org/abs/2502.03349"
+        - text: "Proceedings"
+          url: "https://proceedings.mlr.press/v267/cusumano-towner25a.html"
       featured: true
 
 - year: 2024
